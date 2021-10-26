@@ -1,6 +1,6 @@
 {
-  "name": "antd-dayjs-webpack-plugin",
-  "version": "1.0.6",
+  "name": "@electerm/antd-dayjs-webpack-plugin",
+  "version": "1.0.7",
   "description": "Day.js webpack plugin for Ant Design (antd)",
   "main": "src/index.js",
   "scripts": {
@@ -27,5 +27,9 @@
     "url": "https://github.com/ant-design/antd-dayjs-webpack-plugin"
   },
   "author": "iamkun",
+  "files": [
+    "src",
+    "README.md"
+  ],
   "license": "MIT"
 }
