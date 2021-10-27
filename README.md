@@ -1,5 +1,7 @@
 # antd-dayjs-webpack-plugin
 
+This is a fork of original antd-dayjs-webpack-plugin, just update to support webpack 5.
+
 [![NPM version](http://img.shields.io/npm/v/antd-dayjs-webpack-plugin.svg?&colorB=51C838&style=flat-square)](https://www.npmjs.org/package/antd-dayjs-webpack-plugin)
 
 A webpack plugin for [Day.js](https://github.com/iamkun/dayjs). 一个 Day.js 的 Webpack 插件。
@@ -22,7 +24,7 @@ Replace Moment.js with Day.js in antd project in ONE step. Bundle size reduced f
 ## Usage 使用方法
 
 0. Install `npm i dayjs --save`. 安装 `dayjs`。
-1. Install `npm i antd-dayjs-webpack-plugin --save-dev`. 安装 `antd-dayjs-webpack-plugin`。
+1. Install `npm i @electerm/antd-dayjs-webpack-plugin --save-dev`. 安装 `antd-dayjs-webpack-plugin`。
 2. Add an instance of the plugin to the webpack plugin configuration. 更新 webpack 配置。
 
 
@@ -30,7 +32,7 @@ Replace Moment.js with Day.js in antd project in ONE step. Bundle size reduced f
 
 ```js
 // webpack-config.js
-const AntdDayjsWebpackPlugin = require('antd-dayjs-webpack-plugin');
+const AntdDayjsWebpackPlugin = require('@electerm/antd-dayjs-webpack-plugin');
 
 module.exports = {
   // ...
