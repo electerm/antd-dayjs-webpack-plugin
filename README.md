@@ -21,8 +21,6 @@ Replace Moment.js with Day.js in antd project in ONE step. Bundle size reduced f
   <img width="300" height="170" alt="moment dayjs 2kb" src="https://user-images.githubusercontent.com/17680888/54087181-72613880-438b-11e9-878a-a01ff0fdf7bf.png">
 <div>
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## Usage 使用方法
 
 0. Install `npm i dayjs --save`. 安装 `dayjs`。
